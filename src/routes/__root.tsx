@@ -79,6 +79,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "BioPatch AI — Intelligent Biopolymer Drug-Delivery Modeling" },
+      { name: "google-site-verification", content: "QKMymeO7I2ZHvCS-Sjo9MoAJ6ZG2G21XeXiN_F7MhE0" },
       { name: "description", content: "AI-powered platform for simulating, predicting and optimizing controlled drug release from biodegradable biopolymer patches." },
       { name: "keywords", content: "BioPatch AI, BioPatch, biopolymer drug delivery, drug release modeling, transdermal patch simulation, pharmacokinetics machine learning, biodegradable polymer science, Higuchi release simulator, drug release prediction" },
       { property: "og:title", content: "BioPatch AI — Intelligent Biopolymer Drug-Delivery Modeling" },
